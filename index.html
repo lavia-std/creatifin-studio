@@ -177,6 +177,20 @@
 @media(prefers-reduced-motion:reduce){.pg-stage .placed{animation:none!important}.pg-stage .placed.swing{animation:none!important}}
 
 </style>
+ </style>
+ <style>
+  /* Menyembunyikan badge dan drawer bawaan Netlify */
+  [data-netlify-deploy-id],
+  #netlify-identity-widget,
+  iframe[title*="Netlify"],
+  div[class*="netlify"],
+  a[href*="netlify.com"] {
+    display: none !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+  }
+</style>
 </head>
 <body>
 <div id="studio-cursor" aria-hidden="true"></div><div id="studio-pointer" aria-hidden="true">✳</div>
